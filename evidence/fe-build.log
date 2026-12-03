@@ -1,0 +1,14 @@
+
+> sunrise-fe-antd@1.0.0 build
+> vite build
+
+vite v5.4.21 building for production...
+transforming...
+✓ 3094 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     0.73 kB │ gzip:   0.45 kB
+dist/assets/nen-BrDr04ax.jpg      295.14 kB
+dist/assets/index-CDEuJi2l.css     15.23 kB │ gzip:   4.15 kB
+dist/assets/index-Qtw7K31N.js   1,475.17 kB │ gzip: 463.05 kB
+✓ built in 5.97s

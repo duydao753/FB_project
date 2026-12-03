@@ -1,0 +1,4 @@
+# .dockerignore cho Backend
+target
+.git
+*.md
